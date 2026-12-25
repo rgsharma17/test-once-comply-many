@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+# Real test results are sensitive. Keep them in this folder, never on GitHub.
+/private/
