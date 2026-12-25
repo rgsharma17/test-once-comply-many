@@ -15,8 +15,8 @@
     {"control": "TC-06", "result": "pass", "evidence_start": "2025-10-01", "evidence_end": "2026-09-30", "scope": ["production", "corporate", "cardholder"], "values": {"scan_interval_days": 90}},
     {"control": "TC-07", "result": "pass", "evidence_start": "2025-10-01", "evidence_end": "2026-09-30", "scope": ["production", "corporate", "cardholder"], "values": {"review_interval_days": 1}},
     {"control": "TC-08", "result": "pass", "evidence_start": "2025-10-01", "evidence_end": "2026-09-30", "scope": ["production", "corporate", "cardholder"], "also_covers": ["pci"]},
-    {"control": "TC-09", "result": "pass", "evidence_start": "2026-03-10", "evidence_end": "2026-03-10", "scope": ["production", "corporate"]},
-    {"control": "TC-10", "result": "pass", "evidence_start": "2026-04-14", "evidence_end": "2026-04-14", "scope": ["production", "corporate", "cardholder"], "values": {"exercise_interval_days": 365}, "also_covers": ["pci"]},
+    {"control": "TC-09", "result": "pass", "evidence_start": "2026-03-10", "evidence_end": "2026-03-10", "scope": ["production", "corporate"], "also_covers": ["soc2"]},
+    {"control": "TC-10", "result": "pass", "evidence_start": "2026-04-14", "evidence_end": "2026-04-14", "scope": ["production", "corporate", "cardholder"], "values": {"exercise_interval_days": 365}, "also_covers": ["iso", "pci"]},
     {"control": "TC-11", "result": "pass", "evidence_start": "2025-10-01", "evidence_end": "2026-09-30", "scope": ["production", "corporate", "cardholder"], "values": {"training_interval_days": 365}, "also_covers": ["pci"]},
     {"control": "TC-12", "result": "pass", "evidence_start": "2025-10-01", "evidence_end": "2026-09-30", "scope": ["production", "corporate", "cardholder"], "values": {"review_interval_days": 365}, "also_covers": ["pci"]}
   ]
