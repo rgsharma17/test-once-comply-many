@@ -1,0 +1,145 @@
+[
+  {
+    "id": "TC-01",
+    "title": "Multi-factor authentication",
+    "kind": "ongoing",
+    "test": "Check that all interactive access requires MFA.",
+    "maps": {
+      "nist": {"ref": "IA-2", "basis": "primary"},
+      "iso": {"ref": "A.8.5", "basis": "judgment"},
+      "soc2": {"ref": "CC6.1", "basis": "third-party"},
+      "pci": {"ref": "8.4.2", "basis": "standard"}
+    }
+  },
+  {
+    "id": "TC-02",
+    "title": "User access review",
+    "kind": "ongoing",
+    "test": "Check that managers reviewed all access, removed what was not needed, and signed off.",
+    "maps": {
+      "nist": {"ref": "AC-2", "basis": "primary"},
+      "iso": {"ref": "A.5.18", "basis": "crosswalk"},
+      "soc2": {"ref": "CC6.3", "basis": "third-party"},
+      "pci": {"ref": "7.2.4", "basis": "standard", "limit": {"value": "review_interval_days", "max": 184, "text": "reviews at least every six months"}}
+    }
+  },
+  {
+    "id": "TC-03",
+    "title": "Leaver access removal",
+    "kind": "ongoing",
+    "test": "Compare leavers with active accounts and check how quickly access ended.",
+    "maps": {
+      "nist": {"ref": "PS-4", "basis": "primary"},
+      "iso": {"ref": "A.5.18", "basis": "judgment"},
+      "soc2": {"ref": "CC6.2", "basis": "third-party"},
+      "pci": {"ref": "8.2.5", "basis": "standard", "also_needed": "evidence that access ends immediately, including remote access"}
+    }
+  },
+  {
+    "id": "TC-04",
+    "title": "Password settings",
+    "kind": "ongoing",
+    "test": "Check minimum length, and that letters and numbers are both required.",
+    "maps": {
+      "nist": {"ref": "IA-5", "basis": "primary"},
+      "iso": {"ref": "A.5.17", "basis": "crosswalk"},
+      "soc2": {"ref": "CC6.1", "basis": "third-party"},
+      "pci": {"ref": "8.3.6", "basis": "standard", "limit": {"value": "minimum_length", "min": 12, "text": "at least 12 characters"}}
+    }
+  },
+  {
+    "id": "TC-05",
+    "title": "Critical patching",
+    "kind": "ongoing",
+    "test": "Compare patch release and installation dates for critical fixes.",
+    "maps": {
+      "nist": {"ref": "SI-2", "basis": "primary"},
+      "iso": {"ref": "A.8.8", "basis": "crosswalk"},
+      "soc2": {"ref": "CC7.1", "basis": "third-party"},
+      "pci": {"ref": "6.3.3", "basis": "standard", "limit": {"value": "critical_patch_days", "max": 30, "text": "critical patches within one month"}}
+    }
+  },
+  {
+    "id": "TC-06",
+    "title": "Internal vulnerability scans",
+    "kind": "ongoing",
+    "test": "Check scan dates, fixes for high and critical findings, and rescans.",
+    "maps": {
+      "nist": {"ref": "RA-5", "basis": "primary"},
+      "iso": {"ref": "A.8.8", "basis": "crosswalk"},
+      "soc2": {"ref": "CC7.1", "basis": "third-party"},
+      "pci": {"ref": "11.3.1", "basis": "standard", "limit": {"value": "scan_interval_days", "max": 92, "text": "scans at least every three months"}}
+    }
+  },
+  {
+    "id": "TC-07",
+    "title": "Security log review",
+    "kind": "ongoing",
+    "test": "Check that security logs were reviewed and alerts followed up.",
+    "maps": {
+      "nist": {"ref": "AU-6", "basis": "primary"},
+      "iso": {"ref": "A.8.15", "basis": "crosswalk"},
+      "soc2": {"ref": "CC7.2", "basis": "third-party"},
+      "pci": {"ref": "10.4.1", "basis": "standard", "limit": {"value": "review_interval_days", "max": 1, "text": "reviews at least daily"}}
+    }
+  },
+  {
+    "id": "TC-08",
+    "title": "Change approval",
+    "kind": "ongoing",
+    "test": "Sample production changes for approval before release.",
+    "maps": {
+      "nist": {"ref": "CM-3", "basis": "primary"},
+      "iso": {"ref": "A.8.32", "basis": "crosswalk"},
+      "soc2": {"ref": "CC8.1", "basis": "third-party"},
+      "pci": {"ref": "6.5.1", "basis": "standard", "also_needed": "the reason, security impact, testing and back-out steps for each sampled change"}
+    }
+  },
+  {
+    "id": "TC-09",
+    "title": "Backup restore test",
+    "kind": "event",
+    "test": "Restore a sample of backups and check the data.",
+    "maps": {
+      "nist": {"ref": "CP-9", "basis": "primary"},
+      "iso": {"ref": "A.8.13", "basis": "crosswalk"},
+      "soc2": {"ref": "A1.3", "basis": "third-party"}
+    }
+  },
+  {
+    "id": "TC-10",
+    "title": "Incident response exercise",
+    "kind": "event",
+    "test": "Run an exercise and record lessons and plan updates.",
+    "maps": {
+      "nist": {"ref": "IR-3", "basis": "primary"},
+      "iso": {"ref": "A.5.24", "basis": "judgment"},
+      "soc2": {"ref": "CC7.4", "basis": "third-party"},
+      "pci": {"ref": "12.10.2", "basis": "standard", "also_needed": "coverage of every plan element listed in 12.10.1", "limit": {"value": "exercise_interval_days", "max": 366, "text": "a test at least every 12 months"}}
+    }
+  },
+  {
+    "id": "TC-11",
+    "title": "Security awareness training",
+    "kind": "ongoing",
+    "test": "Check training completion for new and existing staff.",
+    "maps": {
+      "nist": {"ref": "AT-2", "basis": "primary"},
+      "iso": {"ref": "A.6.3", "basis": "crosswalk"},
+      "soc2": {"ref": "CC1.4", "basis": "third-party"},
+      "pci": {"ref": "12.6.3", "basis": "standard", "also_needed": "yearly policy acknowledgment, and use of more than one training method", "limit": {"value": "training_interval_days", "max": 366, "text": "training at least every 12 months"}}
+    }
+  },
+  {
+    "id": "TC-12",
+    "title": "Supplier security review",
+    "kind": "ongoing",
+    "test": "Check that key suppliers were reviewed and issues tracked.",
+    "maps": {
+      "nist": {"ref": "SR-6", "basis": "primary"},
+      "iso": {"ref": "A.5.22", "basis": "crosswalk"},
+      "soc2": {"ref": "CC9.2", "basis": "third-party"},
+      "pci": {"ref": "12.8.4", "basis": "standard", "also_needed": "each payment supplier's current PCI DSS status", "limit": {"value": "review_interval_days", "max": 366, "text": "a status check at least every 12 months"}}
+    }
+  }
+]
