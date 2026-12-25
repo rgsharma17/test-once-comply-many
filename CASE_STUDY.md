@@ -1,6 +1,6 @@
 # Case study: when does "test once, comply many" work?
 
-**In short:** a made-up payments company linked 12 controls to 47 requirements across four security assessments. It tested 11 of those controls, and only 25 links held up. Redesigning the tests and adding the missing one raised that to 43.
+**In short:** a made-up payments company linked 12 controls to 47 requirements across four security assessments. It tested 11 of those controls, and only 24 links held up. Redesigning the tests and adding the missing one raised that to 43.
 
 Harborline Pay is fictional, and so are its results. The framework thresholds are real.
 
@@ -18,9 +18,9 @@ Each test result was compared with what every framework needs:
 | --- | --- | --- | --- | --- | --- | --- |
 | NIST 800-53 self-assessment | 12 | 9 | 0 | 1 | 1 | 1 |
 | ISO 27001:2022 audit | 12 | 8 | 1 | 1 | 1 | 1 |
-| SOC 2 Type 2 report | 12 | 7 | 2 | 1 | 1 | 1 |
+| SOC 2 Type 2 report | 12 | 6 | 3 | 1 | 1 | 1 |
 | PCI DSS 4.0.1 assessment | 11 | 1 | 2 | 6 | 1 | 1 |
-| **Total** | 47 | 25 | 5 | 9 | 4 | 4 |
+| **Total** | 47 | 24 | 6 | 9 | 4 | 4 |
 
 PCI DSS had the most trouble: only 1 of its 11 links could be fully reused. There were five reasons, across all four frameworks:
 
@@ -39,7 +39,7 @@ Harborline Pay redesigned the tests before the next cycle:
 1. **Use the strictest limit.** Reviewing access every six months satisfies PCI DSS and the frameworks that set no number.
 2. **Test all the systems at once.** Each sample covers production, corporate and cardholder systems where they are in scope.
 3. **Test across the period.** Ongoing controls are sampled over the full SOC 2 period instead of on one day.
-4. **Collect the extras together.** The evidence request includes the additional items PCI DSS asks for.
+4. **Collect the extras together.** The evidence request includes everything each framework needs. For example, the backup restore is now part of a wider recovery plan test, which SOC 2 A1.3 looks for.
 5. **Fill the gap.** Supplier reviews had not been tested at all, so they were added.
 
 The strictest limit isn't always the right choice. Daily log review across every system may cost more than it saves. A company can also keep the stricter rule for cardholder systems and test those separately.
@@ -54,7 +54,7 @@ The strictest limit isn't always the right choice. Daily log review across every
 | PCI DSS 4.0.1 assessment | 11 | 10 | 0 | 0 | 1 | 0 |
 | **Total** | 47 | 43 | 0 | 0 | 4 | 0 |
 
-One more test was run, and 18 more links held up. The four that remain all come from one failed test: access for people who left was not removed on time.
+One more test was run, and 19 more links held up. The four that remain all come from one failed test: access for people who left was not removed on time.
 
 That is the other side of reuse. A shared control that passes helps four assessments. A shared control that fails hurts all four, so shared controls deserve the most attention.
 

@@ -103,7 +103,7 @@
     "maps": {
       "nist": {"ref": "CP-9", "basis": "primary"},
       "iso": {"ref": "A.8.13", "basis": "crosswalk"},
-      "soc2": {"ref": "A1.3", "basis": "third-party"}
+      "soc2": {"ref": "A1.3", "basis": "third-party", "also_needed": "a test of the wider recovery plan, not only a backup restore"}
     }
   },
   {
@@ -113,7 +113,7 @@
     "test": "Run an exercise and record lessons and plan updates.",
     "maps": {
       "nist": {"ref": "IR-3", "basis": "primary"},
-      "iso": {"ref": "A.5.24", "basis": "judgment"},
+      "iso": {"ref": "A.5.24", "basis": "judgment", "also_needed": "the approved incident plan, with roles and procedures"},
       "soc2": {"ref": "CC7.4", "basis": "third-party"},
       "pci": {"ref": "12.10.2", "basis": "standard", "also_needed": "coverage of every plan element listed in 12.10.1", "limit": {"value": "exercise_interval_days", "max": 366, "text": "a test at least every 12 months"}}
     }

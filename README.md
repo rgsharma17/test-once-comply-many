@@ -2,7 +2,7 @@
 
 A case study and a small tool that check when one control test can support several security frameworks, and when it can't.
 
-**Start here:** [read the case study](CASE_STUDY.md). A made-up company links 12 controls to 47 requirements in NIST 800-53, ISO 27001, SOC 2 and PCI DSS. It tested 11 of them, and only 25 links hold up.
+**Start here:** [read the case study](CASE_STUDY.md). A made-up company links 12 controls to 47 requirements in NIST 800-53, ISO 27001, SOC 2 and PCI DSS. It tested 11 of them, and only 24 links hold up.
 
 ## What the tool checks
 
@@ -45,11 +45,14 @@ The library in [controls.json](controls.json) has 12 controls. Each mapping has 
 | `standard` | Requirement number and limit checked against the text of PCI DSS v4.0.1. The choice to link it is mine. |
 | `judgment` | My own mapping. |
 
+Some links also list extra evidence under `also_needed`. For PCI DSS, it comes from the standard. For ISO 27001 and SOC 2, it is my judgment.
+
 Requirements are described in my own words. Use the official documents for the exact text.
 
 ## Limits
 
 - `REUSE` means the result can be used as evidence. It does not mean the requirement is met.
+- SOC 2 A1.3 applies only if the report covers Availability.
 - Each control has one mapping per framework. Real control libraries have many.
 - ISO 27001, NIST 800-53 and SOC 2 mostly leave limits to the company, so only PCI DSS limits are built in.
 - The 365-day evidence age is an assumption in the sample. Agree the real figure with your assessor.
