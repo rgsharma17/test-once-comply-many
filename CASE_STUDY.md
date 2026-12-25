@@ -1,6 +1,6 @@
 # Case study: when does "test once, comply many" work?
 
-**In short:** a made-up payments company ran 11 control tests to support four security assessments. On paper, those tests seemed to cover 47 links to framework requirements. Only 25 held up. Redesigning the tests raised that to 43.
+**In short:** a made-up payments company linked 12 controls to 47 requirements across four security assessments. It tested 11 of those controls, and only 25 links held up. Redesigning the tests and adding the missing one raised that to 43.
 
 Harborline Pay is fictional, and so are its results. The framework thresholds are real.
 

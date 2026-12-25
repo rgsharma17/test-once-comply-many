@@ -2,7 +2,7 @@
 
 A case study and a small tool that check when one control test can support several security frameworks, and when it can't.
 
-**Start here:** [read the case study](CASE_STUDY.md). A made-up company's 11 tests seem to cover 47 links to requirements in NIST 800-53, ISO 27001, SOC 2 and PCI DSS. Only 25 hold up.
+**Start here:** [read the case study](CASE_STUDY.md). A made-up company links 12 controls to 47 requirements in NIST 800-53, ISO 27001, SOC 2 and PCI DSS. It tested 11 of them, and only 25 links hold up.
 
 ## What the tool checks
 
